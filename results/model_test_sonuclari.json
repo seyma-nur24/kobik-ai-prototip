@@ -1,0 +1,137 @@
+{
+  "model": "existing local BERTurk checkpoint",
+  "input_format": "same concatenated question and answer format as training",
+  "results": [
+    {
+      "split": "test",
+      "n": 4941,
+      "accuracy": 0.9664035620319773,
+      "macro_f1": 0.9665383012729848,
+      "per_class": {
+        "weak": {
+          "precision": 0.9332943241661791,
+          "recall": 0.9684274438372799,
+          "f1": 0.9505363528009536,
+          "support": 1647
+        },
+        "average": {
+          "precision": 0.9695841092489137,
+          "recall": 0.9483910139647844,
+          "f1": 0.9588704726826274,
+          "support": 1647
+        },
+        "excellent": {
+          "precision": 0.9981492905613819,
+          "recall": 0.9823922282938676,
+          "f1": 0.9902080783353733,
+          "support": 1647
+        }
+      },
+      "confusion_matrix_labels": [
+        "weak",
+        "average",
+        "excellent"
+      ],
+      "confusion_matrix": [
+        [
+          1595,
+          49,
+          3
+        ],
+        [
+          85,
+          1562,
+          0
+        ],
+        [
+          29,
+          0,
+          1618
+        ]
+      ],
+      "observed_labels": {
+        "2": 1647,
+        "1": 1647,
+        "0": 1647
+      }
+    },
+    {
+      "split": "heldout_test",
+      "n": 12285,
+      "accuracy": 0.9734635734635735,
+      "macro_f1": 0.9735135308723306,
+      "per_class": {
+        "weak": {
+          "precision": 0.9513772455089821,
+          "recall": 0.96996336996337,
+          "f1": 0.9605804111245465,
+          "support": 4095
+        },
+        "average": {
+          "precision": 0.9713155291790306,
+          "recall": 0.9592185592185593,
+          "f1": 0.9652291436294386,
+          "support": 4095
+        },
+        "excellent": {
+          "precision": 0.9982784062961141,
+          "recall": 0.9912087912087912,
+          "f1": 0.994731037863007,
+          "support": 4095
+        }
+      },
+      "confusion_matrix_labels": [
+        "weak",
+        "average",
+        "excellent"
+      ],
+      "confusion_matrix": [
+        [
+          3972,
+          116,
+          7
+        ],
+        [
+          167,
+          3928,
+          0
+        ],
+        [
+          36,
+          0,
+          4059
+        ]
+      ],
+      "observed_labels": {
+        "2": 4095,
+        "1": 4095,
+        "0": 4095
+      }
+    }
+  ],
+  "exact_answer_text_overlap_audit": {
+    "train_rows": 39675,
+    "train_unique_answer_texts": 16,
+    "evaluation_splits": {
+      "val": {
+        "rows": 5019,
+        "unique_answer_texts": 15,
+        "exact_answer_texts_seen_in_train": 15,
+        "rows_with_answer_seen_in_train": 5019
+      },
+      "test": {
+        "rows": 4941,
+        "unique_answer_texts": 16,
+        "exact_answer_texts_seen_in_train": 16,
+        "rows_with_answer_seen_in_train": 4941
+      },
+      "heldout_test": {
+        "rows": 12285,
+        "unique_answer_texts": 16,
+        "exact_answer_texts_seen_in_train": 16,
+        "rows_with_answer_seen_in_train": 12285
+      }
+    },
+    "warning": "Every answer text in test and heldout_test also appears in train. Metrics are not independent evidence of answer-template or real-response generalization."
+  }
+}

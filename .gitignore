@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+outputs/*.zip
+*.log
+*.tmp
+.env
+data/insan_degerlendirme/ham_veri/gercek_cevaplar/*
+!data/insan_degerlendirme/ham_veri/gercek_cevaplar/README.md
